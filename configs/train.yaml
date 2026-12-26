@@ -1,0 +1,11 @@
+# 起始配置，尚未调参。以验证集 macro-F1 选 best.pt。
+train:
+  seed: 42
+  device: auto
+  batch_size: 32
+  epochs: 15
+  patience: 4
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  class_weights: sqrt_inverse
+  clip_grad_norm: 1.0

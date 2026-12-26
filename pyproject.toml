@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mix-reply-model"
+version = "0.1.0"
+description = "Message-level reply detection for multilingual game chat"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "torch>=2.6,<3",
+    "numpy>=1.26,<3",
+    "PyYAML>=6,<7",
+    "transformers>=4.49,<5",
+    "sentencepiece>=0.2",
+    "safetensors>=0.4",
+    "huggingface-hub>=0.27,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

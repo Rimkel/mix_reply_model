@@ -1,0 +1,5 @@
+# 仅取训练集中的试标子集，沿用完整验证集。
+dataset:
+  pilot_only: true
+train:
+  epochs: 5

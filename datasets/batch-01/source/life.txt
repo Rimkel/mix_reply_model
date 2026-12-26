@@ -1,0 +1,175 @@
+# 01
+jこの猫耳まだある？;z广场这边好卡;eAny bunny tails left?|s@?13:还有俩|c@3:兔尾没了诶
+k장갑에 보석 박혀 있나요?;jその靴、即決いくら？;eHow much for the cape?|c@1?23:手套镶过了，[一千二]|f@12:手套上有颗红宝石，靴子一口价两千。
+j[もち]売）夜光塗料 3個セット;eCan we meet at the docks to trade?|s@2:码头见|c@I:刚贴戒指属性的 再贴下呗
+eI'll pass on the bow, ty;k활 사요 귓 주세요|s@2:弓已私|f@N:有人想一起去刷声望吗？
+j[Mugi]取り置きできる？;k[Nabi]저도 예약 되나요?|c@?12:能留到晚上哈|c@1:Mugi 给你留着呢
+
+# 02
+eHow many slots on the helm?;j杖って何スロ？;k수리비는 누가 내요?|s@?12:双孔|c@3?12:[一个孔]，修理我出
+j指輪の交換、今いける？|s@1:等下哈|f@I:刚才说能帮忙估价的那位还在吗？
+k마력 주문서 한 장 구해요;z收十张敏捷卷，散的不要;j知力の書は売れた？|c@2:敏卷一组正好十张 要不|c@N:先下了各位 晚点见
+j小鳥の卵と交換しない？;eWould u take a pet collar instead of gold?|f@12:我可以换鸟蛋，项圈就算了。|c@?12:换倒是能换 你差价咋补
+e[Hana]Did my gold come through?;j[Hana]あ、送り先の名前合ってる？|c@1:钱这边还没到啊|s@2:没写错
+
+# 03
+z有人出节日烟花吗;j赤の花火10個ってバラ売り可？;eCan u split the sparklers pack?|c@?23:行啊 想拆几份|s@3:仙女棒不拆
+e[Luz]which stall is yours?;k단검 팝니다;j[Rin]何番の露店にいる？;z这两天摊位费又涨了|s@?13:17号|c@1:Luz 我摊在喷泉旁呢
+j入札は何時まで？;eWhen do bids open?;j最低いくらから？|f@3?12:底价是六百金，[时间定在八点半]。|c@13:9点截，300起哈
+k지금 우편함 앞인데 어디세요?;eTrading post down again lol|f@1:我在邮筒背后的树下等你。|c@I:你刚给的暗号能再敲遍嘛
+e[Noa]Selling a blue dye kit;j[Noa]ごめん青じゃなくて紫だった！|s@2:紫也行|c@N:有没有人缺个奶啊
+
+# 04
+jこの服、試着できる？;k상의만 따로 사도 돼요?|c@1:试穿点右键就行啦|s@2:上衣不单卖
+e[Wick]Can u hold this till reset?;j[Ame]リセまでキープ頼める？;j送料ってそっち持ち？|c@3?12:邮费我包了，[能留]|f@?12:我可以帮你留到刷新。
+z收传送石 只要紫的;eAnyone got any blue port stones?;k보라색 시세 왜 이럼|s@2:蓝的有|c@N:换线先 这边挤爆了
+jギルド倉庫に入れとく？;eI'll mail it if that's easier?|c@?12:好呀 那就麻烦你啦|f@12:放进公会仓库就好，不用寄给我。
+k아까 산 망토가 안 보여요;jバッグの装備欄にない？|s@2:装备栏空的|c@I:谁刚发的补丁说明 来个链接呗
+
+# 05
+j[豆]赤い方で合ってる？;e[Leaf]Was it the red one you wanted?|s@?12:对 红的|c@2:Leaf 就你那个红的
+eAny offers on my ring?;k귀걸이도 가격 제시해 주세요;jトレード場所どこにする？|s@3:南桥|c@3?12:南桥吧，[我出4k]
+j[ソラ]バザーに出したよー;j[ソラ]検索に出る？;z终于卖掉了呜呜|c@2:搜了下 还刷不出诶|f@I:你之前列的三把斧子里，第二把卖掉了吗？
+k쌍검 하나 구합니다;eWTB quiver x1;j矢筒買います、1個だけ|c@?23:箭袋这有个多的|f@N:今晚维护会提前吗？
+e[Oz]Will that rune work on my axe?;j[Oz]あと何回使えるの？|s@2:还剩3次|c@12:斧子能用啊 还剩两次呢
+
+# 06
+eWhat mats are u after for the mount?;j騎乗ペットって譲渡できたっけ？;k탈것 이거 몇 인승임?|c@1:坐骑换月砂 一袋就成|f@23:这是双人坐骑，解绑之后就可以交易。
+j[海]サーバー違っても買える？;e[Rain]Can I buy across servers too?|s@?12:不跨服|s@I:刚那图呢
+e[Lala]what color is the ribbon?;z[初七]丝带啥色呀;k당근도 파나요?|c@3?12:[米白偏黄]，胡萝卜卖完惹|c@3:有哇 胡萝卜要几根
+j定型文しか打てないの不便すぎｗ;eDo you have change for 100?|s@2:找不开|f@N:请问有人在南区见过蓝色的猫吗？
+k제 상점에 하트 좀 눌러주세요~;eLike my shop for a free cookie!;jもうお菓子配り終わった？|c@3:饼干还剩一小堆呢|c@?12:点赞了哈
+
+# 07
+jオークション履歴どこで見るん？;k낙찰 수수료 몇 퍼예요?|f@12:拍卖记录在右上角，手续费是百分之五。|s@1:点小锤子
+z[云间]有没能闪的法球;e[Ziv]LF blink orb;j[Ana]今装備してるのも出せる？|c@?12:闪现球我倒是有|c@3?12:穿身上的不卖啦，[闪现球有个闲的]
+eOffering two tickets for the lamp;jランプ一個にチケ三枚出すよ|s@2:三张成交|c@?12:想拿票换灯啊 那你再加张呗
+k이 무기 레벨 제한 있나요?;eIs that sword trade locked?;j買うなら今のうちかなぁ|f@2:这把剑已经过了交易冷却期。|c@I:刚才提到的那家黑店 叫啥来着
+j売れたーありがと！;eAnyone doing appraisals today?|c@N:找个固定队啦 萌新一只|s@2:估价找我
+
+# 08
+k[토끼]박스 몇 개 남았어요?;e[Mo]How many crates u got?;j[サク]箱の中身ってランダム？|f@3?12:箱子里开的东西是随机的，[库存还剩七个]。|c@?12:刚数了下还仨
+j[Fuu]衣装プレビューと色違うんだけど;e[Fuu]is it just the lighting?|s@2:嗯 光线问题|c@I:前面谁喊我收宠的 再滴我下
+j槍と交換なら即決します;eWTT my staff for a dagger;z[苏子]长枪换我这把弓嘛|s@?13:枪我有|c@3:苏子 你那弓多少攻先瞅瞅
+eSet bonus still works with 2 pieces?;j足だけ買うといくら？|s@1:得凑三件|f@12:两件也能触发套装效果，鞋子单买是九百金。
+k새 상점 배경 이쁘다 ㅋㅋ;j看板の文字って変えられるの？|c@N:有人要跑每日不 我正好缺人|c@2:招牌随便改哇 点那个笔
+
+# 09
+j[Pia]ミニペットの受け渡し、駅でいい？;z今天集市人真多;k[비]기차역에서 거래 가능해요?|s@?13:车站ok|c@1:Pia 小宠带去车站吧
+eTake 20% off if u buy both;jどっちか片方だと割引なし？;eIs this weekend only?|c@2:是啊 单件原价哈|s@3:周一也有
+k[달]반지 각인 뭐예요?;j[Nui]指輪の刻印、見せて～|c@?12:戒指上刻的月蚀呀|f@I:上一轮公布的中标人能再报一下名字吗？
+eCan you dye the wings?;j羽って染色できるの？;ehow do we get to ur booth?|c@3?12:坐船过来，[翅膀染不了哦]|s@N:谁有鱼竿
+j[楓]大口だと安くなる？;k[楓]한 번에 몇 개까지 살 수 있나요?|c@2:一次最多拿两组喔|f@12:买得多可以打九折，一次最多买五组。
+
+# 10
+eNeed a price check on this wand;jこの石、相場より高いかな？;z帮看下短杖能卖多少|c@?13:短杖估摸着值个1w吧|s@N:有人爬塔吗
+j[ナツ]バラの種を青インクに交換できます？;k물약 배송 됐나요?;eAny blue ink for my sunflower seeds?|f@2?13:药水已经寄出去了。[蓝墨水可以换你的种子]。|s@3:向日葵不收
+eWhat level can I wear these gloves?;j手袋、修理何回まで？;k장갑에 붙은 옵션 바꿀 수 있어요?|c@13:20级能戴了 洗词条也行哈|s@1:手套30级
+k강화석 두 개만 구해요;j強化石2つ余ってない？;z有人要背包格吗|c@?12:强化石两块刚好够|c@3:扩包我想要哎
+j[しの]先払いなの？;e[しの]Or split half now half later?|f@2:可以先付一半，尾款见面再结。|c@I:借我附魔刀那个朋友还在不
+
+# 11
+k[Ryu]입찰 취소 돼요?;z这回拍卖人好少;j[Ao]間違って入札したんだけど取り消せる？;eHow much is the deposit?|s@?13:撤不了|c@4?13:押金两百哈，[能撤标的]
+j落札した人おめ～！;eAnyone know who won the saddle?|s@2:马鞍我拍的|c@N:我去挂机摆个摊咯
+e[Len]can u craft that mask on commission?;j[Len]素材は持ち込みかな？|c@1:面具可以找我代做哇|f@12:我能代做面具，你得自己带齐材料。
+j発光エフェクトだけ消せる？;k할인 쿠폰이 적용이 안 돼요|s@1:发光能关|f@I:先前给我报过运费的那位能私聊我吗？
+j[Aki]パンプキンの家具まだ探してる人？;eWho wanted the pumpkin furniture?|c@?12:南瓜家具是我在找呀|c@1:Aki 南瓜那套帮我留着呗
+
+# 12
+j[Mio]このネックレス、耐久いくつ？;k[Mio]세트 효과도 있음?;eany idea what the necklace durability is?;z是新池子的那个吗|c@?13:项链耐久满的 一百|s@1:Mio耐久80
+eGem for gem?;k보석끼리 맞교환 하실래요?;j虹の粉ってまだ要る？|c@3?12:彩粉不用了，[宝石可以互换啊]|f@?12:我想先看看你打算拿来交换的宝石。
+jこの兜、顔隠れちゃう？;eCan u send a screenshot wearing it?|f@12:这顶头盔会遮住脸，我发张上身图给你。|s@2:图私你了
+z[北岛]兄弟摆摊在哪张图开啊;jメンテ明けから値段おかしくない？;ePets sell so fast rn|s@1:落霞城摆|c@I:借我金币那人呢 再吱个声呗
+k닉네임에 공백 있어요?;eTrying to send the parcel but can't find u|c@N:有人买过通行证没 值嘛|c@1:名字中间有个空格哈
+
+# 13
+j速さと防御、どっちの石が欲しい？;eCrit gem for sale, anyone?;k치명 보석 사실 분|s@1:要速度石|c@?23:暴击宝石我收啊
+e[Jun]listing gone already?;j[Kei]出品消えた？;k경매장 새로고침 단축키가 뭐예요?|f@3?12:按 F5 就能刷新，[商品已经下架了]。|s@?12:嗯下了
+k이거 계정 귀속이에요?;j倉庫経由でサブに送れるかな？;z在仓库卡住了+1|c@12:绑号的，放仓库能给小号|c@N:钓鱼大赛还有几天来着
+j[ユズ]交換ありがとう！|s@1:不客气哈|c@I:刚才谁说有攻略站的 给个网址呗
+eAny chance you'll accept vouchers?;z刚抽到重复的皮肤;jそのマント、再販あるかな|f@1:这次交易我只接受代金券。|c@3:披风下个月就返场啦
+
+# 14
+j[Sai]そちらの品、試しに一個だけ買える？;e[Una]Can I buy just one to try?;e[Yoa]Which batch has higher quality?;jイベント報酬受け取り忘れた…|f@3?12:第二批的品质更高，[你可以先买一个试试]。|c@?12:买一个试试没问题呀
+k분해하면 가죽 몇 장 나와요?;jこの鎧って分解しても平気？|s@1:出三张皮|c@N:公会收人不 除了周二都在
+eWho's got a spare caravan pass?;j荷車の通行証1枚ほしい;k카트 진짜 느리다|s@?12:通行证有|c@I:还是刚才那个折扣吗 多少来着
+z我要的是无字版的旗子哈;eAre the flags customizable?;j内側も染められる？|c@1:懂啦 给你留个空白旗|f@23:旗面可以自定义，里面那一层也能染。
+eCan you loan me the hat for a pic?;k모자 돌려드렸어요|c@1:拍照的话帽子借你一会儿呀|s@2:帽子收到了
+
+# 15
+j刻印入りだから売れないよね？;k유저 이름 지우는 아이템 어디서 삼?;eIs there a fee to remove the name?|f@2:清除名字的道具在杂货店二楼。|c@13:刻名字了也能卖，抹名另收钱哈
+e[Sio]Paying in guild tokens ok?;j[Po]ギルドコイン払いでも大丈夫？;k몇 시까지 접속해 계세요?|s@?12:不收公会币|c@3?12:挂到10点，[公会币也中]
+k나눔 추첨 몇 명이에요?;z蹲个抽奖;j結果どこで見れる？|s@3:看置顶|c@1:这波抽5个~
+j売り子の見た目って変更できる？;eCan i change the shopkeeper's appearance somehow?|f@?12:摊主的外观可以在店铺设置里更换。|s@I:刚那单号呢
+eWhat time does the night market close?;j今日も裏通りでやってるんかな？;k이번 주 야시장 꿀잼|c@1:夜市12点收摊哦|c@N:我切个号先 等两分
+
+# 16
+jこの川、夜でもサケ釣れる？;ewhich bait works best for salmon?;k연어 새벽에도 잡혀요?|s@?13:能钓到|c@2?13:蚯蚓好用，[能上鱼的]
+j[ぽん]竿折れた…;j[ぽん]修理って港まで戻るしかない？|f@2:你可以直接用背包里的修理包。|s@I:上个点再标下
+k하늘어 떼 어디 떴어요?;z我鱼筐又满了;eAnyone seen the skyfish swarm?|c@?13:飞鱼群在大瀑布那！|c@N:有没有一起刷外观的呀
+e[Pico]Do I reel on the first bite?;j[Pico]浮きが赤くなるまで待つんだっけ？|s@1:第一口别拉|f@12:第一次咬钩先别拉，等浮漂变红再收线。
+jヌシってサイズどれくらい？;k대어 낚으면 업적 줘요?|c@2:有成就 给个称号啥的|c@1:鱼王差不多两米多吧
+
+# 17
+e[Sam]Bring a sickle?;j[Rai]鎌持ってく？|s@?12:带上吧|c@2:Rai 镰刀你带就好
+j溶岩石ほしい人いる？;k용암석 좀 남는데 가져갈 사람?;eWhose pick is lying by the cart?;z车快没耐久了|c@3?12:镐子是我的，[熔岩石我想要]|c@?12:缺缺缺 熔岩石给我
+k여기 철광석 리젠 몇 분임?;eIs it shared loot?;j採掘レベルいくつから掘れる？|f@13:这里的铁矿每五分钟刷新，采矿十级就能挖。|s@2:各捡各的
+j金鉱脈出た！;z今天运气不错;eI can't see ur ping, what grid?|s@3:D7格|c@N:这周谁还没打周本呀
+eMy bag says overweight now lol;j石だけ倉庫に送れないっけ？|f@2:石头可以从背包里单独送到仓库。|c@I:前面教我配矿工天赋那位回来没
+
+# 18
+j塩足りない人～;eAnybody need some salt?;k냄비는 누가 챙김?|c@?12:盐这边少一撮|s@3:锅我拿了
+k오븐 몇 도로 맞춰요?;j焚き火で焼くと焦げる？;eWhat temperature for the oven?|f@2?13:直接放到篝火上烤会糊，[烤箱调到一百八十度]。|s@?13:180度
+z谁要素菜举手;j肉抜きでもバフ変わらない？;eHow long does the food buff last?|c@2:不放肉也一样加属性的|s@1:我吃素🙋
+j[泡]余ったミルクどうする？;j[泡]チーズ仕込んどく？|c@I:刚才贴的甜点食谱 能再发一回不|f@12:剩下的牛奶正好用来做奶酪，你先做一批吧。
+eWho's using the last stove?;k손님 주문이 다 사라졌는데 나만 이래?|c@2:订单消失+1 雾草|c@N:有人会调滤镜嘛
+
+# 19
+jこの布で何作ってほしい？;eWho unlocked the velvet pattern?;k이 천으로 뭐 만들어 드릴까요?|s@?13:做围巾|c@2?13:丝绒图我解了，[麻烦做条围巾呗]
+z图纸说要纺锤;j紡ぎ車ってどこに置いた？|s@2:阁楼上|c@N:有组看烟花的吗
+j[イチ]裁縫の師匠に会えた？;e[Lin]Found the sewing teacher yet?|c@?12:跑遍了还没找到呜呜|s@I:路线图重贴下
+eCan I recraft to change the stats?;k다시 만들면 원단 또 들어가요?;j端切れめっちゃ貯まるね|f@12:可以重做来换属性，但还得再消耗一份布。|c@2:重做也得花布的哦
+jそのストール手作り？;eDo you take custom color requests?|f@1:这条披肩是我自己织的。|c@2:可以定色呀 给个色号就行
+
+# 20
+k비 오면 버섯 더 많이 나요?;j雨だとキノコ増える？;z采集篮要破了;eAny use for the poisonous ones?|c@4?12:[下雨会多点]，毒蘑菇拿来炼药啊|c@?12:是的啊 一下雨就冒一堆
+j森の入口に薬草生えてるよ;eIs that mint or sage?|s@2:是薄荷|c@N:晚点想跑个商 有人一起嘛
+e[Maki]where are the glowing flowers?;j[豆腐]光る花どこ？;k저 꽃은 맨손으로 캐요?|s@?12:山洞深处|f@3:那种花要戴上手套才能采。
+j根っこ残した方がいい？;eHow long before the herbs grow back?|c@1:根先别拔哈|f@12:采的时候要留根，草药一天就能长回来。
+jまたハチに刺されたｗ;z别往蜂巢底下走啊;k해독제 있는 분?|s@3:解毒的有|c@I:谁刚贴了全图的花期表 找不到了
+
+# 21
+j[Luca]柵の高さどれにする？;k[Bo]울타리 높이는 뭐로 할까요?;eWho's bringing logs over?|s@?12:选矮的|c@3?12:木头我搬吧，[围栏弄低点]
+z那个壁灯咋悬空了啊;j設置モードの回転キーってどれ？;eThe roof clips through the lamp lol|s@2:旋转按R|c@I:你刚甩的装修码少一位吧
+eWhere do we get blueprints for stairs?;j階段の図面どこで取ったの？|c@?12:楼梯图打完主线给的呀|f@N:有人知道下个赛季什么时候开始吗？
+k톱 빌려줄 사람?;jやっぱ釘の方が足りないｗ;eCan I use the workbench now?|s@1:锯子拿去|f@13:我的锯子可以借给你，工作台也空出来了。
+j床材は竹にする？;e[Sun]nah I'd go with oak|c@1:竹地板就挺好呀|c@2:Sun 我也投橡木一票
+
+# 22
+j魔力ポーション一回に何本作れる？;eHow many healing pots per craft?;k연금솥 누가 옮겼음?|c@3?12:炼金锅我挪的，[一锅出五瓶]|s@?12:每次3瓶
+eNeed a sample of ur fire resist brew;j氷耐性の方を試飲したいです;k둘 다 맛은 똑같음ㅋㅋ|c@?12:可以呀 分你一口尝尝|f@2:我可以给你留一瓶冰抗药试喝。
+j錬金術の試験、受かった？|s@1:没过😭|c@N:转个地图先 我卡得要死
+z[果冻]灵芝得磨碎嘛;e[Kit]Are we adding water first?;j[Ren]火加減はどうする？|s@1:灵芝整颗|f@23:先加水，再把火调到最小。
+k강화 물약 중첩돼요?;jそろそろ材料切れそう|c@1:增益叠不了哦 会顶掉|c@I:刚那张成功率表咋没了 再发个
+
+# 23
+j鍛冶レベルどこまで上げた？;k대장장이 몇 렙이심?;eWhich town has the advanced forge?|f@3?12:高级锻炉在雪城，[我的锻造练到四十了]。|c@?12:锻造刚冲到30啦
+eWho took the tongs?;z别踩到炭火啦;j金床空いてる？|c@1:钳子在我这 等会还哈|s@3:铁砧空着
+k도끼날을 더 얇게 만들까요?;eWant a thinner blade on that axe?|s@?12:再薄点|c@N:走啦走啦 我去看拍卖
+j装備の修理って自分でやる方が安い？;eDo repair kits break on use?;z我耐久全红了啊啊|c@1:自己修省得可多了|f@12:自己修更便宜，不过修理包用一次就没了。
+j炉に炭入れといたよ;eAny spare steel bars for the hinges?|c@I:说能帮我刻名字那个师傅 在嘛|s@1:加炭谢啦
+
+# 24
+e[Bea]Do you have the key to the barn?;k비료 만드는 법 알아요?;j[イロ]納屋の鍵そっちにある？|s@?13:钥匙在我这|c@2?13:肥料用草灰合呀，[钥匙没带]
+j白い牛の名前決めた？;eHow do I get it to follow me?|f@1:我想给那头白牛起名叫糯米。|s@2:举着麦子
+z[竹子]东边那块田播完没;k[람]동쪽 밭에 씨 다 뿌리셨어요?|c@?12:东边那块还差一行呢|c@I:你上回那个作物排期表借我瞅瞅
+eCan I plant rice here?;j水やり、朝だけで足りる？|s@1:水稻种不了|f@12:这里可以种水稻，早晚都要浇水。
+j[铃]ハチミツ集めたらどこに入れる？;j[铃]間違えて一個食べたｗ;eAnyone got spare eggs?|c@1:蜂蜜扔蓝箱子里就好啦|c@N:有没有人想去山顶拍照呀
+
+# 25
+k목걸이에 진주 몇 알 들어가요?;jティアラ作るのに真珠いくついる？;eDo u need the jeweler's toolset?;z包里全是贝壳了|c@3?12:工具带一套呗，[珍珠要五颗]|s@?12:珍珠x6
+j[Rue]ガラス細工の依頼誰か受けてー;e[Neo]Need a glassworker for a commission!|c@?12:玻璃单子我接我接|s@2:Neo我接
+eDid u keep the scraps?;k작업 실패했는데 재료 돌아오나요?;j昨日から失敗続きだわ|f@2:制作失败会返还一半材料。|c@I:上午那个分解教程能再转下嘛
+jピアスの宝石、丸い方にする？;k테두리는 은으로 해도 돼요?|c@12:圆宝石配银边 行啊|s@1:选方的
+eDo you still need help getting sand?;j砂浜やっと晴れたね;z玻璃瓶又碎了两个…|c@1:够啦够啦 沙子不用帮我挖了|f@N:我想给公会设计一枚新徽章。
+

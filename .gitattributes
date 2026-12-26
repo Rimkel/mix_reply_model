@@ -1,0 +1,4 @@
+* text=auto eol=lf
+datasets/** -text
+*.pdf binary
+*.docx binary

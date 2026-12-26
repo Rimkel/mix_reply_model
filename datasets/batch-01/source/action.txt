@@ -1,0 +1,174 @@
+# 01 副本配合
+j一発目の詠唱止められる人〜;eI'll take the second kick;k쫄은 어디로 모아요?|c@1:头一个打断交给我呗|s@3:小怪拉墙边
+e[Liv]rez me pls, behind the statue;j床の毒やばｗ;k[Do]저도 죽었어요 살려 주실 분?;jボス今何％？|c@?13:等下哈，战复还在转|f@4?13:首领还剩三成血，[我得等战复好了才能拉你起来]。
+j赤玉食べていい？;eCan I eat the blue orb?|s@?12:吃吧|c@2:蓝的别吃啊
+z还有个人在读条;z我这边门还灰着;eWhich lever opens it?;j合言葉なんだっけ;j待機中〜|c@I:开门顺序那张图裂了 重发下呗|f@34:拉最左边的杆，暗号是月光。
+j羽根落ちた！;eanyone still need the boots?|c@2:鞋子让给我呗，差一件套装了|s@N:修下装备先
+
+# 02
+j後半の散開、何時方向だっけ;k보호막 언제 써요?;eWhat clock spot did I get again?|f@?13:你分到的是七点钟方向。|f@2?13:请在读条过半时开盾，[你站七点钟方向]。
+k저 탱 처음이라 천천히 갈게요;j道わかる人先行ってくれる？|c@2:跟着我的小狐狸走就行哈|c@N:我这咋又切成窗口了
+eDoes anyone have a cleanse?;jカエルは解除しないでね;z我中了沉默 能驱一下吗|c@3:沉默给你解了嗷|s@?13:我能驱
+j[Kasumi]ここの箱って毎週リセット？;j[Kasumi]鍵どこで拾った？;k열쇠 먹었음|s@12:周刷 井底捡的|c@I:你前面说的那条隐藏成就咋触发来着
+ecrashed on the last pull sorry;j準備おｋ？|s@2:妥|c@1:闪退嘛 没事儿
+
+# 03
+j[Fuji]鎖ついた！誰か切って;k[Dal]제 사슬 좀 끊어 주세요;eWhere's the safe tile?;z地板好晃|f@?12:我过来帮你把锁链斩断。|c@3?12:踩白格，[锁链我帮你弄]
+e[Rex]how many stacks before swap?;k바닥 원 두 개 겹쳐도 됨?;e[Rex]nvm got the swap timing;jじゃあ床の円は離す？|c@I:之前那张站位图还有没啊|s@?24:圈别叠
+k이펙트 좀 줄여야겠다;j外周の花、時計回りで取る？|c@2:反着吃，从北边起|c@N:我背包又满了救命
+eis that your decoy in the middle?;j回復フィールド敷くのどこがいい？;k마나 다 썼어요 ㅠ|s@1:分身是我的|f@12:中间的是我的分身，把治疗阵放在入口吧。
+j一緒に塔踏んでくれない？|s@1:成|c@1:我来我来，给我留半个身位
+
+# 04
+e[Mae]ugh these spiders again;j[Uta]糸で動けない 助けて〜;e[Mae]can someone free me from this web too?;k보스 어디로 데려갈까?|c@?23:别急这就给你解网|f@4?23:把首领带去斜坡，[我现在就去救你出来]。
+k체력 물약 떨어짐;j誰か青ポ余ってる？;z吃完药有公共cd么|s@2:蓝药给你|c@3:不共cd 放心磕
+j次の爆弾、担当決まった？;eis that puddle permanent?|c@12:炸弹我处理，水过会儿自己消|s@I:上条码没记全
+j[Haru]もう一回いこうか;e[Pen]wanna try once more?|s@?12:来|c@N:今晚维护记得领邮件哈
+eholy that was close;j宝箱ロットした？;k파티 버프 다시 줄까?|c@3:补个buff呗 我掉了|f@2:我已经把箱子里的东西都掷过点了。
+
+# 05
+j雑魚無視でいい？;k마지막 보스 광폭 몇 분임?;eis the miniboss skippable|f@?13:可以直接绕开，不需要打。|c@2?13:七分钟狂暴，[可以不打]
+eI got the curse, should I run out?;jその呪い、解除できないよ|f@1:中了诅咒请跑到角落等它结束。|c@N:下把让我玩会儿弓呗
+j盾役、左右どっち？;k돌진 내가 유도할까?;eTank goes on which side?;jスキップ押したよ|s@?13:右边|s@2:冲锋你引
+ewe're down a healer;z法师的冰箱能挡住这波吗;jペットしまった方がいいかな|c@23:冰箱能躲，宠先收咯|s@3:收宠
+jあれ、扉閉まったんだけど;k다들 보스 방 안에 들어갔어요?|c@I:刚才说要替补的那位还在不|c@2:还差我一个啊等会
+
+# 06
+eDo we kite the wolves or burn them?;j狼こっちきたｗ;k보라색 기둥 누가 밟을래요?|c@1:别风筝啦，直接秒狼|s@13:秒狼 紫我踩
+j[Sumi]うちのHP見えてる？;e[Vee]can u see my health bar?;k[Sol]제 피통도 보여요?;z界面又抽了|f@?123:我这里可以正常看到你的血条。|c@2:Vee你血条咋是空的
+j恐怖って何秒続くん？;eWhere do we drop the totem?;eHow many seconds does the root last?|c@2?13:图腾插柱子后面，[大概五秒吧]|s@?13:三秒左右
+jタイムラインずれた？;eadds are early;jえーもう来るの|c@N:大伙儿打完要不拍个照呀|f@I:刚才分配打断顺序的人能把名单再发一遍吗？
+j橋の真ん中に亀裂ある;k점프해야 돼요?;jこれ落ちたら即死？|c@2:跳一下稳点儿|s@3:摔不死
+
+# 07
+j左上の鏡何色？;z后面还刷了一面;ecolour of bottom mirror pls|c@1:左上那个黄的呀|s@?13:紫的
+j[Rei]歌のバフいる人？;z有谁要我的加速么;eportal still up?|f@3?12:传送门还开着，[可以给我加一下吗]？|c@?12:我我我 给我整一个
+eI'll hold aggro;j装備の耐久、大丈夫？;k누가 음식 깔아 줄래요?|s@23:耐久够 我摆饭|c@3:吃的交给我啦 带了一桌
+k이거 어디서 부활함?;j床ペロ仲間増えたなｗ|f@1:在倒地界面选回到检查点就能复活。|c@I:你说的那个奶妈宏我没看清 能重贴不
+j笛鳴らすタイミングわかる？;eonly the flute holder gets the prompt|c@N:有点渴 我去倒杯水哈|s@1:读条末尾吹
+
+# 08
+j火力足りてる？;k여기 권장 투력이 얼마예요?;eare we doing enough dps?;z我还没换输出装|c@?13:输出肯定够的啊|c@2?13:建议战力八万，[伤害够啦]
+e[Pip]who's collecting pages?;e[Pip]and who reads the book?;j表紙かわいい|s@12:我捡 队长读|c@2:读书这活儿让法师来呗
+j床変わるよー;j緑の床に乗る人決めた？;eWho volunteers for red?;jうわ重い|c@?23:我上去站着吧|s@I:上条语音再发下
+jモグラどこ行った？;k파란 버섯 먹은 사람?|c@1:那地鼠钻你脚底下去了hhh|s@2:我吃的蓝菇
+eone last chest then done;j報酬二倍って今日までだっけ？|f@2:双倍奖励到明天早上六点才结束。|f@N:谁能帮我开一下公会仓库的权限？
+
+# 09
+k빨간 표식 뜨면 나가요?;j分身も本体と一緒に殴るの？;eWhat do I do if I get the red mark?|c@?13:出人群去角上蹲着|f@2?13:分身先别打，[中了红标就去角落等]。
+j[Jun]攻撃スキル何個セットした？;eHow many healing pots did you bring?|s@?12:4个|c@2:红瓶我没带诶
+e[Ore]do we split for the duet?;z嘘 看头顶音符;j[Jun]死の歌は詠唱止められる？|c@13:二重唱分开站，死歌能断的|s@N:谁开麦了
+j今の痛っ;eis there a debuff on me?|f@2:你身上还有两层破甲。|c@I:让咱们脱披风的那位，原因说下呗
+jステルス切るよー;k지금 딜 시작해도 됨?|s@2:开打|c@1:隐身先别解啊！
+
+# 10
+j井戸に投げるコインって何枚だっけ;eany idea how many coins the well wants?;j誰かまだ水中にいる？|s@?12:仨|c@3?12:我还在底下游呢，[丢三个]
+jレバー動いた！;eWho's watching the pressure plate?;z谁来盯计时器啊;k불 켜짐|f@?23:我会一直盯着，你们放心。|c@23:踏板计时器我都能看，你们先走
+j闇耐性の指輪って必須？|s@1:用不着|f@1:最好把暗抗戒指戴上，容错会高一些。
+eDOTs break sleep right?;j睡眠担当いなくなった…;k다음 방 가도 돼요?|c@I:刚刚说的那把带吸血的弩 叫啥来着|s@1:会打醒
+j台風くるぞ〜;k기둥 뒤로 숨는 거 맞죠?;eI can't even see the boss lol|c@2:对啊贴着柱子背面躲|c@N:我有多的洗点水 谁要
+
+# 11
+j小部屋見て戻るね;ewhich floor are we farming?;z咋还在爬楼啊|s@2:刷九层|f@I:你们之前提到的那条密道从哪里进去？
+eCan I roll on the wand?;j両手剣ほしいんだけど振っていい？;k저는 패스|s@?12:roll吧|c@12:魔杖和大剑随便掷呗 都没人要
+e[Nox]my invuln is down;j[Kii]頭割り、代わってくれん？;k[Lux]레이저 대신 맞아 줄 수 있음?;j[Una]次の波、何匹だっけ|c@4?23:下一波六只吧，[我替你吃]|c@?23:行啊 换我扛
+k해제 담당 접속 끊겼어요;z等他一下吧;j毒は自分で治せるの？|f@3:背包里的解毒草可以自己用。|s@N:武器发光了！
+e[Ed]save ults for the eggs?;j[Ed]卵は全部で４つ？|c@2:蛋有五个啊 少算了个|c@1:大招别留了兄弟
+
+# 12
+eI'm stuck on loading;u□ 27/30 □;j中の人数わかる？|s@3:里面27个|c@N:打完有跑日常的没
+j[Nero]ボスの背中乗れるってマジ？;k[Uri]저 비석 위에 올라갈 수 있어요?;e[May]what's the hotkey for interact?|c@?12:能上去啊 试试|f@3?12:互动键默认是F，[你可以爬上去]。
+z奶不够？我换下天赋;eheals are fine, need more interrupts;jタンク落ちた原因わかる？;jちょっとログ遡ってくる|c@1:哥不用切奶|f@23:我来补打断，刚才坦克是被连续暴击打倒的。
+k[Nori]내가 먼저 뛰어?;j[Tomo]先にジャンプするの私でいい？;eplatform disappears in 5s|s@?12:你先跳|c@I:之前发跳跳乐视频的老哥，求个慢放版
+jミミックかどうか見分けつく？;elock's upside down;k그럼 이 상자 열어도 돼?|c@1:看铰链呗 真的有俩|s@3:别开
+
+# 13
+e[Kai]come stand by my banner for regen;k[Rin]마나 채워 줄게 제 옆으로 오세요;j[Poc]今何フェーズ目だっけ？;z好多旗子重叠了|f@3?12:现在是第三阶段，[我马上就到你旁边]。|s@?12:来了来了
+k내구도 몇 남음?;j装備壊れる前に修理しとこ;eHow many repair kits left?|s@?13:还剩6|c@3:修理包用光了啊
+j檻の鍵開ける順ってある？;k보라색 열쇠는 제가 들고 있어요;eare we escorting both npcs?|s@13:先红 全护送|c@N:卡得我想关特效了
+j[Mo]いま誰が狙われてる？;j[Mo]挑発効くんかな;eTaunt immune is showing up for me;k광폭 30초;z留爆发再打一轮|c@1:盯上你了Mo，快跑|f@I:刚才标出巡逻路线的那张图可以再发一次吗？
+eok that shockwave is huge;jジャンプで避けれるやつ？|c@2:能跳过去，早点按|c@2:跳也没用啦 得翻滚
+
+# 14
+k구슬이 안 보여;ewhat's the symbol over my head?;j次の安置のマークどれ？|c@?23:月亮那个啊|s@2:头顶星号
+eCatch the fish alive or kill it?;j釣ったら何で運ぶ？;k미끼 어디서 구해요?|f@13:要活捉，诱饵在码头的木桶里。|c@2:拿任务给的桶装呗
+j経験値バフって何分？;eWho runs the torch first?;z火把滚下去了…;k가속 물약 몇 분 지속돼요?|s@?14:两分钟|c@2?14:头棒给我，[持续三分钟]
+eThis shrine needs 2 people;j一人足りない、誰かきてー|c@I:刚刚讲石碑上那句谜语的 再念一下|s@N:有人带箭没
+j近接組、ボスの前に立たないでね;k어차피 뒤에서 때려야 세요;ecan pets trigger the cone?|c@1:收到 近战都绕后哈|f@3:宠物也会触发扇形攻击，最好先收起来。
+
+# 15
+eI'm low on arrows;j爆弾の導火線って矢で切れる？;k화살 좀 나눠 주실 분?|c@?13:分你半组箭哈|s@2:射不断
+j[Pun]今日は音なしでやってるｗ;e[Ava]can someone type when to dodge?;k[Pun]피할 때 채팅 쳐 줘요;j[Tai]回避は何回？|s@4?23:两次，[我打字]|f@?23:等需要闪避的时候我会打字提醒你。
+eWait for the shield to drop;z出了破盾提示么;k맵에 별 찍힌 분 누구세요?|c@N:咦 你们都换头像了喔|c@3:星标我啊 走前面的那个
+j二段ジャンプってどうやるん？;eand where do I get that skill|c@12:主线第三章送的，空格连按两下|s@I:坐标只看到前俩
+j防御薬の効果切れた;k경비병 몇 시에 교대함?;eour carry is still afk;j薬飲み直していい？|f@2:守卫会在游戏时间凌晨四点换班。|c@4:再喝一瓶吧 没事
+
+# 16 竞技协作
+k탑 미아;jドラ触っていい？;eI have smite up;jバロン始めても平気かな|s@?24:别动|c@4:大龙先放放，等打野来
+e[Rae]who took our blue?;j[Hina]敵サポのフラッシュあと何秒？;k[Dew]아군 원딜 점멸 몇 초 남음?;z有人能帮我抢个草嘛|c@4?23:草我蹲着呢，[闪还有四十秒]|s@?23:闪差20s
+j[Puni]ボット代わってほしいな;e[Puni]can u play adc?;jミッド空いたね|f@12:我可以跟你换下路，射手我也能玩。|c@I:上面发符文页那个 能不能截全一点
+ejust hit 6;j一緒に川の視界取りに行こ？|s@2:走呗|c@N:这把皮肤手感真怪
+j相手の青バフ残ってる？;k정글님 블루 저 주실래요?|c@2:蓝让你啦 中单快拿|f@1:对面的蓝已经被他们打野收掉了。
+
+# 17
+epayload just turned the corner;j次、誰がカート押す番？;z我在追奶妈;k화물에 몇 명 붙어 있어요?|c@4:车边上站俩呢|s@I:谁说换图来着
+j裏口、何人来た？;k정문 몇 명임?;eI'll stay on cart|f@?12:我只看到三个敌人过来。|s@12:后2正1
+e[Kit]can you take over pushing for me?;j隊長、リスポまで何秒？;j[Sol]高台の見張り、交代できる？|c@2?13:复活还得等六秒，[我去替你吧]|c@?13:我能换你下来
+k밀지 말고 궁 모으자;j次のチェックポイントまで何メートル？|s@2:15米|f@N:我打算把队伍语音的音量调高一点。
+e[Wren]do u have speed boost for the ramp?;k[Ha]상대 방벽 빠졌어요?;jヒール届かんって|c@1:有加速 等上坡再开|c@2:对面墙刚交过呀
+
+# 18
+jこっちの拠点やっと取れた;eC is empty fyi;kA 혼자 지켜도 됨?|f@3:A点一个人守不住，等我来帮你。|s@N:又掉帧了
+e[Luc]rotate to B with me?;k[Mae]저랑 D 가실 분?;jあっちの旗、誰が持ってんの|s@?12:我跟你|c@3?12:旗子在队长手上，[等我 我跟你走]
+j[Kin]B踏まれてる、応援ほしい;e[Fox]need backup at C;kD도 지원 와 주세요;j[Kin]まだ耐えられる|c@?123:我这就过去帮啊|s@2:Fox我来帮
+j敵が抜けたのって東？;z绕后那个被抓了;eare we up on tickets?|c@I:绕水路那段被刷上去了 求重发|f@13:他们从东侧溜过去了，我们的票数还领先。
+eI don't need a babysitter on A;kB에 탱 한 명 더 올 수 있어요?;j次の確保ボーナスいつ？|c@2:我换坦去B呗|c@3:占点加分还早呢 差半分钟
+
+# 19
+k지금 궁 있어요?;jフリーズできる？;eCan you ult this wave?|c@?13:大还没转好呢|s@2:线能控
+j自陣の森入られた;eWho stole our red?;z我才清完上半区;k상대 서폿 집 갔음?|c@24:红是对面打野偷的，辅回了|f@4:他们辅助还在下路草里，没有回城。
+e[Sox]can I have next wave?;j[Luna]次の砲台ミニオン譲って？;k[Paw]와드 어디 박았어요?|s@3?12:河道，[让你]|c@?12:你吃你吃 我不抢
+jこのスキンのエモート見てｗ|c@N:我下一波要越塔了啊|s@I:你贴的图糊了
+k우리 원딜 노플임;jロームするなら中か上か教えて;eAnyone have antiheal?|f@2:我这次会去上路游走。|c@3:重伤我出了 别重复买
+
+# 20
+eis their goalie afk?;jパスほしい人いる？;k슛 각 나와요?|s@2:传我！|c@3:射不了，被封死啦
+j[Jun]クロスってどのボタン？;e[Aya]what key is slide tackle?;k누구 골키퍼 할래|f@3?12:这局我来守门，[你要找的键是X]。|f@?12:我用手柄时按的是方块键。
+k전반전 몇 분 남음?;eI keep bumping into the ref lol;jオフサイドあり？|c@13:上半场还两分钟，有越位哈|s@N:下场换球衣
+e[Sky]can u cover my spot at mid?;j[Sky]スタミナないや;e[Jen]can u fill in for me on defense?|c@?13:我替你顶会吧|c@I:你分享的阵型存档 从哪导入啊
+jロスタイム何分？;k이거 자책골로 뜨나요?;eWho's on the corner?|c@3:角球我罚哈|s@2:算乌龙
+
+# 21
+j旗拾ったら足遅くなるの？;eCan I dash with the flag?;k깃발 누가 들고 뛸래요?|c@3:给我拎吧 我腿长hh|f@12:拿旗会减速，但你依然可以用冲刺。
+z兄弟们比分多少了;j相手の旗って何秒で戻る？;eHow many secs to our next speed pad?|s@?23:十秒|c@1?23:二比一咯，[还要等十五秒]
+e[Rem]anyone watching the tunnel?;j[Ena]橋の見張りいるの？;k방금 은신 소리 들림;j[Ena]げ、また落ちたｗ|s@?12:我在盯|c@N:回城键又被我按掉了orz
+jさっきの旗の人どっち逃げた？;eThey're all using the same dye lol|s@1:往钟楼了|f@I:刚才提议换队长的那位能解释一下原因吗？
+z我们家门还剩一半血;eCan you patch the gate?;k상대 성문은 아직 멀쩡해요?|c@2:我去补门 拖一下时间|c@3:对面大门早就塌了啊
+
+# 22
+jさっきの試合、何落ちだった？;k이 맵 연장 있어요?;ewe can totally win this|f@2:这张地图平分时会进入加时赛。|s@1:死了三次
+e[Lux]swap me your freeze card?;k[Ran]기절 카드랑 바꿔 주실래요?;j[Nel]次誰から出る？|c@?12:来吧 跟你换|c@3?12:下一个队长上，[我能跟你换]
+jリングの端踏むとアウト？;eBig guy keeps dodging left;k막기에도 스태미나 들어요?|c@13:踩边没事，格挡要耗体力的|s@I:谁贴的连招表
+k[Bo]내 경기 관전하러 와;j[Okra]観戦でこっち来てくれる？|s@?12:这就观战|c@N:这把完了喝口水先哈
+jコントローラーの振動切った;eour team colour's orange right?|c@2:咱是紫队啊哥|f@2:对，这一轮我们穿橙色队服。
+
+# 23
+e[Lea]when do I hit boost?;k[Noa]드리프트 언제 시작해요?;jここの近道、入口どこ？;z我看地图是个S弯|c@3?12:近路从广告牌钻，[快压线就按]|s@?12:过弯前
+j最終ラップいくぞおお;eWhere do we pass the baton?|s@2:蓝线那儿|c@N:谁的耳机漏音了呀
+k몇 위로 달리는 중?;j前の人、妨害アイテム残ってるかな？;eWho's in third?|f@2:前面那辆车还有一颗墨水弹。|s@1:我第六
+e[Rui]send me the magnet pls;j[Tei]マグネットこっちにちょうだい！|c@?12:马上发你 等我捡到嘛|c@I:上面问雪地胎的是哪个车队的呀
+j最初の分岐、右だっけ？;k다리 위에 바나나 누가 깔았어 ㅋㅋ;eWhere'd u find that horn?|c@3:喇叭活动里白嫖的嘿嘿|f@12:第一个路口要向左拐，桥上的香蕉是我放的。
+
+# 24
+j[Nagi]シールド割れた、エネルギーパック余ってる？;e[Pea]spare energy pack?;k[Tan]상대 몇 팀 살아 있어요?|s@?12:有 给你|f@3?12:场上还有三支敌队，[我给你留了一个能量包]。
+eWhole squad on roof;z我没甲别急;j回復キットならあるよ;k핑 찍은 데로 갈까?|c@4:去标点，我绕过去|s@3:给个大药
+j敵ドローン落とした？;k연막 아직 있어요?;eTheir drone still up?|f@?13:对面的无人机已经被击落了。|c@2:烟就剩一颗喽
+e[Zed]where should we land?;e[Zed]want me to scout ahead?;j南混んでるね|c@I:刚发落地胜率那人还在吗|c@12:跳仓库吧 你帮忙探下呗
+j足音、上？下？|s@1:正楼上|c@N:等会儿我切个输入法啊
+
+# 25
+z咱队有几个奶啊;jタンク出した方がいい？;ehow many of them are flankers|s@?13:俩|c@2?13:嗯你换坦吧，[我数了下有俩]
+eShield ult ready;jバリア張る場所どこがいい？;k힐러부터 들어갈까요?;z左边平台有眼|f@23:把屏障架在楼梯口，治疗先不要进场。|s@2:桥头开盾
+j[Pas]敵の構成見えた？;e[Max]can you see their spawn timer?;k조합 좋네|c@?12:界面挡住了 看不清啊|c@I:前面那段回放的分享码求补一下
+eNeed a sniper for next round;k저는 저격 안 해요;j今のウルト誰の？|c@1:下一把我玩狙呗|s@3:是我大招
+jここ引き分けたらどうなんの？;eall good i can fill;j最後、サポート空いてる？|c@N:救命键盘没电了|f@3:辅助位还空着，你可以直接选。

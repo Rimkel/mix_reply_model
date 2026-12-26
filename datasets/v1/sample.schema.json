@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mix 回复关系标注样本",
+  "description": "一行 JSONL 对应一次预览时可见的历史消息、中文草稿和人工可复核的判断。训练输入仅取 context 与 draft。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "sample_id", "conversation_id", "group_id", "source",
+    "scenario", "context", "draft", "label", "annotation"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0-draft" },
+    "sample_id": { "$ref": "#/$defs/text", "description": "整个数据集内唯一的样本编号。" },
+    "conversation_id": { "$ref": "#/$defs/text", "description": "同一段会话中的多次预览共用此编号。" },
+    "group_id": { "$ref": "#/$defs/text", "description": "同源、改写、翻译和对照样本共用此编号，划分数据集时整组分配。" },
+    "source": { "enum": ["synthetic_example", "simulator", "consented_redacted", "licensed"] },
+    "scenario": { "$ref": "#/$defs/text", "description": "对话场景，仅用于分层统计与审阅。" },
+    "context": {
+      "description": "按可见顺序从早到晚排列，每个消息编号只保留预览时可见的最新修订。",
+      "type": "array",
+      "maxItems": 32,
+      "items": { "$ref": "#/$defs/message" }
+    },
+    "draft": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "language"],
+      "properties": {
+        "text": { "$ref": "#/$defs/text" },
+        "language": { "const": "zh-CN" }
+      }
+    },
+    "label": { "$ref": "#/$defs/label" },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["difficulty", "phenomena", "reason", "review_status"],
+      "properties": {
+        "difficulty": { "enum": ["easy", "medium", "hard"] },
+        "phenomena": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text" }
+        },
+        "reason": { "$ref": "#/$defs/text", "description": "指出支持判断或无法判断的可见证据。" },
+        "review_status": { "enum": ["pending", "approved", "disputed", "rejected"] }
+      }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "optionalText": { "type": ["string", "null"], "minLength": 1, "pattern": "\\S" },
+    "message": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "message_id", "speaker_id", "speaker_name", "language", "channel",
+        "seconds_ago", "text", "revision"
+      ],
+      "properties": {
+        "message_id": { "$ref": "#/$defs/text" },
+        "speaker_id": { "$ref": "#/$defs/optionalText", "description": "会话内发言人代号，无法确认时为 null。" },
+        "speaker_name": { "$ref": "#/$defs/optionalText", "description": "可见的显示名，可重名，未知时为 null。" },
+        "language": { "enum": ["en", "ja", "ko", "zh-CN", "und"], "description": "预览时观测到的语言，未知为 und。" },
+        "channel": { "$ref": "#/$defs/optionalText" },
+        "seconds_ago": { "type": ["integer", "null"], "minimum": 0, "description": "距预览的秒数，不可知时为 null。" },
+        "text": { "$ref": "#/$defs/text", "description": "当时可见的消息正文，保留识别噪声。" },
+        "revision": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "messageIds": {
+      "type": "array",
+      "maxItems": 32,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/text" }
+    },
+    "label": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["intent_type", "target_message_ids", "possible_message_ids", "target_language"],
+      "properties": {
+        "intent_type": { "enum": ["SINGLE", "MULTIPLE", "AMBIGUOUS", "BROADCAST", "NEW_TOPIC", "INSUFFICIENT"] },
+        "target_message_ids": { "$ref": "#/$defs/messageIds", "description": "确定直接回应的消息编号。" },
+        "possible_message_ids": { "$ref": "#/$defs/messageIds", "description": "仅在有歧义时列出可能被回应的消息编号。" },
+        "target_language": { "enum": ["en", "ja", "ko", "zh-CN", null], "description": "仅在目标唯一且语言已知时填写该消息的观测语言。" }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "intent_type": { "const": "SINGLE" },
+            "target_message_ids": { "minItems": 1, "maxItems": 1 },
+            "possible_message_ids": { "maxItems": 0 }
+          }
+        },
+        {
+          "properties": {
+            "intent_type": { "const": "MULTIPLE" },
+            "target_message_ids": { "minItems": 2 },
+            "possible_message_ids": { "maxItems": 0 },
+            "target_language": { "const": null }
+          }
+        },
+        {
+          "properties": {
+            "intent_type": { "const": "AMBIGUOUS" },
+            "target_message_ids": { "maxItems": 0 },
+            "possible_message_ids": { "minItems": 1 },
+            "target_language": { "const": null }
+          }
+        },
+        {
+          "properties": {
+            "intent_type": { "enum": ["BROADCAST", "NEW_TOPIC", "INSUFFICIENT"] },
+            "target_message_ids": { "maxItems": 0 },
+            "possible_message_ids": { "maxItems": 0 },
+            "target_language": { "const": null }
+          }
+        }
+      ]
+    }
+  }
+}

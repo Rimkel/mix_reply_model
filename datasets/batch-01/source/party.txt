@@ -1,0 +1,174 @@
+# 01
+jまだ枠あるー？;k초행도 받아요?;eI'll switch to tank|s@1:剩俩坑|f@12:还剩两个位置，第一次打的也可以来。
+e[Pi]what time are we doing dailies?;j[Umi]地図周回って何時からだっけ;k누가 파장 할래요?|s@?12:八点半|c@3?12:队长给我呗，[八点半]
+j船着き場集合でいい？;z我还在收菜;ewhich pier tho|c@3:最东边那个码头哈|c@I:刚发马车路线那位再贴下呗
+k나 잠깐 창고 다녀올게;eleaving via the tunnel or the pass?;jトンネル工事中じゃなかった？|c@2:咱走山口吧|f@N:有人知道怎么关掉自动拾取吗？
+j[Noa]こっちの固定来ない？;e[Bea]wanna join us for the weekly instead?|s@?12:行啊|c@2:Bea 拉我下，周常还没清
+
+# 02
+e[Rey]can I tag along on my alt?;j装備って制限ある？;k[Som]저도 부캐로 가도 돼요?|c@?13:小号随便呀|f@2?13:装备没有限制，[带小号也没问题]。
+jちょい休憩しよっか|s@1:好呀|c@N:有没有人收蓝矿呀
+k오늘 몇 판 돌 거예요?;eok back;z赶时间的说一声;jムービー飛ばす感じ？|c@4:过场我想看诶|c@14:就跑一把，动画别跳哈
+e[Zee]where should I park my mount?;j[Ren]ペットどこに置いとけばいい？;j今ロード中|s@?12:门外|f@I:刚才提到的那条近路从哪里拐进去？
+k힐러는 이미 구했어요;jタンク出せる人いる？;eanyone got a speed buff?|s@3:加速有|c@2:我能切坦，等我换个装
+
+# 03
+j塔の鍵いくつ余ってる？;ehow many floors are left?;k마지막 층은 진짜 길어요|s@?12:还剩3|c@1:钥匙还多三把呢
+ealready did story mode;jハード行く？ノーマルにしとく？|c@2:直接上困难呗|s@I:上个队码呢
+j[Mei]集合場所どこだっけ？;k[Hana]짐은 어디에 내려놔요?;e[Otto]who's scouting ahead?|c@3?12:我去探路，[钟楼底下哈]|f@13:我们在钟楼下面集合，我负责去前面探路。
+z我今天带了笛子;e[Wisp]can you put me in group B?;j[Kuro]Bアラ移っていいかな|s@?23:B队行|c@N:话说今天周几来着
+k다들 탈것 있어요?;j[Emi]先導お願いできる？方向音痴でさ;j[Emi]あと、帰りって転送使えるの？|c@2:跟我跑就行啦|f@3:回程可以直接用传送石。
+
+# 04
+ealready finished my runs;j回復枠まだ空いてます？;k저 딜러인데 자리 있나요?|s@?23:还有位|c@2:奶倒是还差个
+j[Hiro]次どの駅で降りる？;j[Hiro]おっと乗り遅れた;e[Nix]how often does the train come?|f@13:我们在雪谷站下车，列车每五分钟一班。|s@3:五分钟一班
+k어제 못 온 분?;z昨天我也没赶上;elooks like half the group was out|c@I:你刚才圈的那个复活点在哪啊|s@1:我没来
+e[Tess]how long till you're ready?;j装備修理できる人〜;k[Bom]버프 시간 얼마나 남았어요?|c@?13:差不多十分钟吧|c@2?13:修理找我，[十分钟左右]
+jこっちは全員そろった;eare we waiting on your side?|f@N:我想把游戏字体调大一点。|c@2:对，我们这儿还差老陆
+
+# 05
+k오늘 레이드 몇 시에 끝나요?;j次の組は何時集合？;eis there a level requirement?;j先にごはん食べてくる|f@3?12:入队要满六十级，[时间是晚上九点]。|c@1:团估计九点能散吧
+j枠ないなら抜けようか？;k잠깐만;z我去拉人了|c@1:别退呀，给你留了|c@N:谁有多的染色剂啊
+e[Mint]inv me to your party pls;j[Aki]こっちも誘ってくれない？|s@?12:拉了|c@12:你俩都邀过啦，看下弹窗
+k왼쪽 계단으로 올라가면 돼요?;ethe lift's broken btw;j屋上から来た人いる？|f@I:之前那个建议走水路的人还在吗？|s@3:我从楼顶来
+j昼の部、参加する？;ecoming to the night run?|s@?12:去|c@2:晚班算我一个嗷
+
+# 06
+j[Rin/party]まだ募集してる？;e[Rin/guild]still recruiting for the fishing crew?;k미끼 챙겨 가야 해요?|c@?12:Rin 还招的呀|c@3?12:饵自己带哦，[Rin 还在招]
+j西の浜に全然人いないんだけど;ewe moved to the bay;z这边浪好大;j砂浜から湾までどうやって行くの？|s@4:贴着礁石走|f@I:之前说要租船的那个人到了吗？
+e[Io]can I get a spot on your boat?;j[Tomo]船乗せて〜;k[Dal]저도 태워 주실래요?|s@?123:上吧|c@123:仨都上来呗，坐得下
+j釣り竿忘れたわ;k낚시 대회 등록은 어디서 해요?|c@1:鱼竿我多带了把，借你呀|f@2:钓鱼比赛要去港务处报名。
+eare you in the beginner bracket or open?;jあっ、エサ逃げたw|s@1:新手组|c@N:今天谁还想刷声望呀
+
+# 07
+k어느 길이 더 빨라요?;jもう霧出てるしなー;eanyone know if we need a torch?|s@3:不用火把|c@13:沿河走快点，火把甭拿
+e[Lex]can we take the north trail?;j[Miu]北ルートでいい？;z我恐高;k[Bo]다리에서 누가 깃발 들 거예요?|f@?12:我觉得走北边那条路挺好。|c@4?12:桥上我举旗，[北线可以的]
+j昨日もここで迷った笑;eis your minimap working?;k혹시 말 타고 있어요?|s@?23:没啊|c@2:小地图还是黑的诶
+ewe made it to camp!;j今どの辺まで来てる？|f@2:我刚走到山脚下的木桥。|c@I:标瀑布的那个点再打一次呗
+j荷物重すぎる…;k창고 보인다;z哈哈 活该拾那么多|s@N:求组挖矿|c@1:太重就扔点石头嘛
+
+# 08
+e[Kay]which role are you looking for?;j詩人じゃなくて踊り子で行きたいんだけど、いける？;j[Kay]あ、詩人被っても大丈夫？|s@?23:可以的|f@1:我们现在主要想招一个近战输出。
+k입장권 샀어?;eoverslept sorry;z我还在切线;jダッシュで来れそう？|c@4:冲过来啦 再等我下|s@I:刚那团名啥
+j何層からの募集ですか？;k출발은 몇 분 뒤예요?|c@1:从五层开呀|f@12:我们从第五层开始，十分钟以后出发。
+z走完好困;ehow many clears do you have?;j先週は何周した？;k공략 영상 봤어요?|c@?23:打过两回吧|c@4?23:攻略视频看啦，[就两回]
+eanyone got the waypoint unlocked?;j私まだだー|c@N:今晚先不吃宵夜了哈哈|s@1:我开了
+
+# 09
+j[Yori]先に交代してくれる人いる？;e[Bee]can someone swap with me after the break?;k전 계속 할게요|c@?12:我能替一下啦|s@1:现在替你
+jバス何人乗り？;k저쪽 일행은 몇 명이에요?;ehow do we call the driver?|s@?12:六个|f@3?12:可以在站牌那里叫司机过来，[一共六人]。
+k단체 사진 어디서 찍어요?;j階段は人多いね;eany preferred emote?|c@1:拍照去喷泉旁吧|s@3:比耶✌
+e[Fei]did you send the waypoints?;e[Fei]actually who is navigating?;z先看会风景;j集合は明日に延期？|f@24:我来带路，集合时间不用推迟到明天。|c@4:不用改天啊，今晚照旧
+jあの衣装かわいー;uthe_□…;k어제 샀어요 ㅋㅋ|c@I:刚提议开红队的咋不见啦|c@N:队里有没有人缺体力药
+
+# 10
+j終電やばいから早めに抜けたい;k전 막차 포기했어요;ehow long does a run usually take?|c@3:顺的话一刻钟吧|f@1:你要赶末班车的话就先走吧。
+eCan you save a checkpoint for us?;j分かれ道のとこ目印置ける？;z我没带护符|s@?12:弄好了|c@N:有人要换金币不
+k[Yeon]이번 주 토요일 시간 돼요?;j[Kiri]日曜の夜空いてる？;ewhat role do you main?|c@3?12:主玩辅助哦，[有空的]|s@?12:没空诶
+ewe don’t need a mage anymore;j弓出せる？|s@2:弓ok|c@I:刚才贴的职业表我没截到哎
+k누가 문 열어요?;jその後は全員左で合ってる？;ecan I just follow the lead?|f@12:我来开门，之后大家一起往左走。|c@3:跟队长跑就行啦
+
+# 11
+jこれってリレー？個人戦？;z我可跑不动;ethat's a long track;k출발 신호 누가 줘요?|c@14:接力啊，发令我来|s@1:个人赛
+e[Sol]what's your bib number?;j[Hal]控えの人、何番ゲートで待機？;k나 연습하고 올게|s@?12:17号|c@2:替补去3号门吧
+j[Dai]集合場所は昨日と同じでいい？;e[Rue]are we keeping the same teams as yesterday?;ewhere do I pick up my badge?|s@?12:照旧|f@3?12:号码牌在报名处领，[跟昨天一样就行]。
+k아직 준비 안 된 사람?;jうわ靴間違えた;ehurry up we're on next|c@1:我还没准备好…|c@I:刚刚那个分棒顺序谁记得啊
+e[Az]looks like we got a tie;j[Az]もう一回走る？|f@N:我想换一下角色的发色。|c@2:算了吧脚都跑麻了
+
+# 12
+j採掘班あと何人必要？;eand how many are going with the gatherers?|s@?12:3个|f@12:采矿队还缺一个人，采集队会有五个人过去。
+z先别进洞;j次の鉱石湧きまであと何分？;enewbie here, is this cave safe?;k다음 조 교대까지 몇 분 남았죠?|c@3?24:洞里挺安全的，[还要五分钟]|c@4:换班还早呢 得等半个钟
+j道具って貸してもらえる？;k저번에 빌린 삽 돌려드렸어요;enever mind I found my axe|s@1:镐借你|c@N:这服务器有拍卖行没
+e[Kit]can you mark the rich vein?;j[Ara]私の場所にピンお願い！;j[Kit]マップ広いなぁ|c@?12:标好了 看地图|s@I:上个矿点呢
+j次の休憩いつにする？;ethe cart is full, heading back;z地上有空箱子;k짐은 어느 상자에 넣어요?|c@1:等这车回来就歇会儿吧|f@4:请把东西放进最右边的箱子。
+
+# 13
+eare pets allowed for the raid?;k펫 이름 귀엽다 ㅋㅋ;j装備チェックある？|f@3:团长会在出发前检查装备。|c@1:宠物还是先收了吧
+j[Haku]練習中に録画してもいい？;e[Ali]can I stream our practice?;j録画の保存先わからん|s@?12:别吧|c@2:直播就算了叭
+k제가 버스비 먼저 내요?;edo we split repair costs up front?;z路人好多啊;jエリアどこ集合にする？|c@4?12:沙漠那块儿集合，[钱先交吧]|s@?12:打完再付
+j休憩中に飯買いに行く人〜;jコンビニ近くて助かる;esame, I live above one|s@1:我也去|c@N:界面咋突然全变英文了
+eis this an all-achievements run?;j全滅したら最初からやるの？|f@12:我们要拿全成就，团灭了就从头再来。|c@I:刚发的禁用名单再甩一下
+
+# 14
+j[Ta]花火の前にどこかで集合する？;e[Lu]where should I leave the spare lanterns?;k축제인데 왜 비가 오죠;z烟花几点放啊|c@?12:茶摊那边吧|c@4?12:烟花整点放，[就在茶摊那儿]
+eanyone still needs a partner?;j浴衣持ってない；；|s@1:我单着|c@2:浴衣我有多的，借你一件？
+k남는 축제 티켓 있나요?;j招待券足りてる？;ewe can buy more at the gate|s@?12:有|f@I:刚才说要带小号看烟花的是哪位？
+e[Moa]which bridge are we meeting at?;j[Moa]あ、そっち何色の風船？|f@12:我们约在运河北桥，拿的是蓝气球。|s@2:蓝的
+jステージ前もういっぱいだ;k줄 서야 돼요?;z我这也挤不动;ewhat's the emote for sitting down?|c@N:突然想喝冰奶茶了哈哈|c@4:动作栏里点那个小凳子就行
+
+# 15
+jランク行く人ー;eanyone up for casuals?;j久々すぎて操作忘れたわ|s@?12:+1|c@2:匹配走起，带带我
+e[Bell]are substitutes playing today?;e[Bell]what map did we ban?;k오늘 코치도 같이 뛰어요?|c@2?13:雪原禁了，[今天上场]|f@?13:今天会参加比赛。
+z今晚我先打野;jミッド空いてる？;k바텀은 누가 가요?|s@3:我走下|c@23:中路空着呢，下路我补吧
+equeued on west by mistake;j鯖変えてから並び直す？|s@2:重排吧|c@I:刚才投的那俩队长谁票多
+jもう観戦入ったよ;eanyone streaming the bracket?;k와 대진표 봐;z上次输太快了;j準備できたら合図ちょうだい|c@5:好了好了 开！|f@N:这赛季的奖励什么时候发？
+
+# 16
+u63218?;j部屋名の頭文字わかる？;e[Rem]I'm getting a room full message|s@1:63218对|c@2:房名开头是个大写Q
+j[Miko]私の部屋見つかった？;e[Neil]can you see my room on the list?;k거기 최대 인원 몇 명이에요?|f@3?12:房间最多能进八个人，[我看到你的房间了]。|c@?12:房间没刷出来诶
+eour private lobby just went public;j鍵かけ直せる？|c@I:你之前说的那个暗号叫啥来着|s@2:锁回去了
+k친구 초대 열어 뒀어요?;jあれ、人減った？;z别再踢错人了啊;edid you turn on spectators?|s@?14:开了|f@14:我开了好友邀请，也允许观战。
+j二部屋作ったよ;esave a slot in the second lobby for me?;k저는 첫 방에 들어갈게요|c@2:二房给你留着呢|c@N:有木有人带我刷材料
+
+# 17
+e[Ryo]mic check, you hear me?;j[Ana]あーあー、聞こえてる？|s@?12:有声|c@12:两个人的麦都听得见啦
+jボイチャ入れる人だけでいいよ;k님 마이크 왜 껐어요?;z我这儿有杂音;eare you using push to talk?|c@2:家里人在睡呢 就闭麦了|s@4:按键说话
+j[Haru]ゲームの音でかい？;e[Mo]am I too loud?;k헤드셋 뭐 쓰세요?|c@3?12:我用的入耳式，[稍微小点]|s@?12:太响了
+evoice keeps cutting out for me;jいったん抜けて入り直すね|c@I:刚才报的频道号截屏有吗|f@N:大厅的背景图在哪里换？
+k팀 채팅에 써 주실래요?;eI left my headset at work;j私も今日は聞き専|f@1:我会把要点打在队伍频道里。|c@2:下次耳机别忘公司啦哈哈
+
+# 18
+eanyone else lagging?;jうちは平気だよ;z红得离谱;k지금 핑 얼마예요?|s@4:220ms|f@14:我这边也卡，延迟已经到两百多了。
+jさっき落ちた人戻れた？;k재접 버튼 눌러 봤어요?;econnection timed out again|c@?12:还没呢 等下|c@N:大伙晚饭都吃啥了
+j[Uma]また固まった？;e[Teo]did the whole server go down?;z我这儿转圈;ehow long should we wait for you?|f@4?12:请再等我两分钟，[好像是的]。|s@?12:对
+k게임 튕기면 페널티 있어요?;j切断何回目？|s@2:第三回了|c@1:掉线不扣分的 放心
+ewe're all still in the instance;z给你留了个位;jキャラ選択までは行ける？|c@3:卡在选人之后那条进度条了|c@I:谁刚发的报错截图，再丢一遍
+
+# 19
+jパッドでやってる人いる？;k점프 키가 뭔가요?;ejust remap it|c@1:我啊 一直用手柄|s@2:空格
+e[Al]is vibration working for you?;j[Ken]背面ボタン反応する？;j[Al]機種どれ使ってる？|s@?12:正常|c@3?12:我用的xbox手柄，[能用啊]
+k키 배치 바꿔도 돼요?;j十字キーの下って何にしてる？|f@12:你可以自己改键，我把方向键下设成了地图。|c@2:十字下拿来切道具了
+e[An]got a spare controller?;e[Ben]do you have a charging cable handy?|c@?12:有个多的，要吗|s@I:刚那型号呢
+jスティック勝手に動く…;z漂移老毛病了;edead zone is set to zero;k설정 어디서 바꿔요?|c@N:有一起肝通行证的没|f@4:死区可以在控制器设置里调。
+
+# 20
+j[Rei]PC勢と遊べるの？;e[Kit]does crossplay work with console too?;z我好像还没更新;k용량 얼마나 필요해요?|c@?12:跨平台可以啊|f@4?12:需要预留二十个G的空间，[跨平台能联机]。
+eI'm on a handheld;jふたりとも同じ機種？;eany idea if save files carry over?|s@3:存档通用|c@N:新出的皮肤好看不
+k서로 친구 추가 먼저 해야 돼요?;jこっちから招待送るね|c@1:得先加好友才搜得到呢|f@I:刚才发的那个版本对照表能再给我看一下吗？
+j今どのハードでやってる？;eis your edition deluxe or standard?|c@12:在ps5上玩，买的标准|s@2:豪华版
+e[Ray]how big was the update?;j[Lio]インストール終わった？;k[Ray]거의 다 됐어요?|s@?23:快了|c@1:更新包有十来个g吧
+
+# 21
+jチャットの字つぶれてない？;k그래픽 옵션 좀 낮춰 볼까요?;j画面ってフルスクにしてる？|s@3:无边框|c@1:字糊成一坨了救命
+e[Joy]what framerate are you getting?;j[Leo]リフレッシュレートいくつ？;z我也在调;j[Leo]解像度は？|s@?12:144|c@4?12:分辨率2K，[现在120]
+k화면 공유 켰어요?;j画面見えてる人いる？|f@2:我能看见你分享的画面。|s@?12:嗯嗯
+j[Kin]こっちの画面だけ真っ暗？;e[Nash]black screen here too;z还以为只有我呢|c@N:这游戏平时几号结算啊|c@I:刚那条调色教程再贴下嘛
+eis there a way to hide names?;j写真撮るならUIも消す？;k단체 사진 기대된다|f@12:名字可以在设置中隐藏，拍照的时候也把界面关掉吧。|c@1:名字在显示里能关哈
+
+# 22
+jMOD入りの部屋でも入れる？;k저는 순정인데 괜찮아요?;eis this save fresh?|c@?12:能进的 放心|c@3?12:昨天开的新档，[能进哈]
+e[Oz]where do I get the mod list?;j[Key]導入手順ってどこ見ればいい？;j[Oz]全部英語か…|s@?12:看置顶|f@12:模组清单在公告里，安装步骤在置顶帖里。
+k서버 버전 몇이에요?;z我还没退;j誰かバージョン戻せた？|s@1:1.8.4|c@3:我回退成功啦！
+jさっきのセーブ消えてない？|c@1:还在捏，吓我一跳|s@N:招个木匠
+ewe need a clean install;z有没有人能帮我看下;uwin□…;j日本語化パッチも入れるべき？|f@4:日语补丁可以按需安装。|c@I:你说的那个冲突文件叫啥来着
+
+# 23
+j観戦枠はいくつ？;k팀당 몇 명으로 할까요?;enot enough space on red|s@?12:4|c@2:一队凑五个呗
+e[Ross]friendly fire on or off?;j[Haru]ミニマップあり？なし？;j[Haru]制限時間も教えて|c@3?12:限时三分钟，[开着吧]|s@?12:关掉
+jマップ固定できる？;eweather's random by default;k비 오는 날씨로 해 주세요|f@13:地图可以锁定，我会把天气调成下雨。|s@3:雨天已调
+j[Hina]部屋名どうする？;j[Hina]やっぱパスだけでいいか;z那我接着玩了;eis it visible in the browser?|c@4:列表里能搜到哦|f@N:新手任务必须在单人模式完成吗？
+k관전 자리 하나 비었어요;eready up!;j途中参加できるようにして〜|c@I:上个房规里禁的道具有啥来着|c@3:中途加入给你打开啦
+
+# 24
+eare we moving to a new region?;j今の鯖残る人いる？;z搬家也太麻烦了|c@2:我打算留老服诶|f@12:队伍会转去新区，但我会留在现在的服。
+k백업 언제 해요?;j引っ越しって何曜日だっけ？;eis our guild name taken there?|s@?12:周二|c@3?12:公会名没人占，[就周二吧]
+jキャラ移すの有料？;eI read the transfer page twice;z跨区不能带金币吗;k창고도 같이 옮겨져요?|c@1:转个角色不用钱的|s@4:仓库不跟
+e[Sol/guild]anyone got a spare transfer token?;j[Sol/party]移行チケット余ってる？;j明日メンテだよ|f@?12:我手里还有一张多出来的转服券。|c@I:刚讲跨区拍卖的再解释下呗
+k이주 신청 버튼이 안 보여요;jあれってアプリからしかできないの？|s@2:网页也行|c@N:话说我今天捡了只小狐狸
+
+# 25
+j画面分割って何人までいける？;k컨트롤러 몇 개 있어요?;ewhose account hosts the session?|c@3?12:我号当主机，[两个]|s@?12:4个
+j二人目はどのボタン押すんだっけ？;jゲスト参加ってできる？;z手柄闪灯了|f@12:第二个玩家按开始键就能用游客身份加入。|s@1:按start
+k키보드 하나로 둘이 돼요?;eI'm down to test it;z等我回家;j同じ画面だと酔わない？|c@4:会晕，我都想吐了|c@1:一个键盘可以双人哒
+e[Zed]wanna use the blue gamepad?;j[Nagi]こっちの赤いパッド使う？|s@?12:好滴|c@N:有没有能改昵称的道具啊
+jこれ左右分割しかないの？;k전 위아래가 편해요;ecan we swap player 1 and player 2?|c@I:谁刚才说能带第三只手柄来着|f@3:可以在玩家菜单里交换一号位和二号位。

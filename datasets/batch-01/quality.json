@@ -1,0 +1,407 @@
+{
+  "samples": 1000,
+  "groups": 500,
+  "nonempty": 998,
+  "message_labels": {
+    "possible": 603,
+    "confirmed": 701,
+    "not_direct": 3764
+  },
+  "main_cases": {
+    "mixed": 100,
+    "single": 400,
+    "ambiguous": 200,
+    "no_direct_reply": 100,
+    "insufficient_context": 100,
+    "multiple": 100
+  },
+  "registers": {
+    "casual": 500,
+    "terse": 300,
+    "full": 200
+  },
+  "scenarios": {
+    "采集制作": 100,
+    "组队集合": 150,
+    "副本配合": 150,
+    "探索解谜": 100,
+    "竞技协作": 100,
+    "装备交易": 150,
+    "房间联机": 100,
+    "公会闲聊": 150
+  },
+  "history_lengths": {
+    "1-3": 522,
+    "4-7": 332,
+    "8-15": 100,
+    "16-32": 44,
+    "empty": 2
+  },
+  "languages_per_message_position": {
+    "ja": 1842,
+    "en": 1486,
+    "ko": 1016,
+    "zh-CN": 690,
+    "und": 34
+  },
+  "single_targets": {
+    "last": 176,
+    "earlier": 224
+  },
+  "max_history": 32,
+  "splits": {
+    "train": {
+      "samples": 660,
+      "groups": 330,
+      "nonempty": 658,
+      "message_labels": {
+        "possible": 397,
+        "confirmed": 462,
+        "not_direct": 2479
+      },
+      "main_cases": {
+        "mixed": 66,
+        "single": 264,
+        "ambiguous": 132,
+        "no_direct_reply": 66,
+        "insufficient_context": 66,
+        "multiple": 66
+      },
+      "registers": {
+        "casual": 330,
+        "terse": 198,
+        "full": 132
+      },
+      "scenarios": {
+        "采集制作": 60,
+        "组队集合": 100,
+        "副本配合": 100,
+        "探索解谜": 70,
+        "竞技协作": 60,
+        "装备交易": 100,
+        "房间联机": 70,
+        "公会闲聊": 100
+      },
+      "history_lengths": {
+        "1-3": 358,
+        "4-7": 204,
+        "8-15": 66,
+        "16-32": 30,
+        "empty": 2
+      },
+      "languages_per_message_position": {
+        "ja": 1250,
+        "en": 970,
+        "ko": 644,
+        "zh-CN": 456,
+        "und": 18
+      },
+      "single_targets": {
+        "last": 116,
+        "earlier": 148
+      },
+      "max_history": 32
+    },
+    "validation": {
+      "samples": 170,
+      "groups": 85,
+      "nonempty": 170,
+      "message_labels": {
+        "possible": 103,
+        "confirmed": 119,
+        "not_direct": 646
+      },
+      "main_cases": {
+        "mixed": 17,
+        "no_direct_reply": 17,
+        "single": 68,
+        "insufficient_context": 17,
+        "ambiguous": 34,
+        "multiple": 17
+      },
+      "registers": {
+        "terse": 51,
+        "full": 34,
+        "casual": 85
+      },
+      "scenarios": {
+        "副本配合": 30,
+        "公会闲聊": 20,
+        "采集制作": 20,
+        "房间联机": 10,
+        "探索解谜": 20,
+        "组队集合": 30,
+        "装备交易": 20,
+        "竞技协作": 20
+      },
+      "history_lengths": {
+        "4-7": 64,
+        "1-3": 80,
+        "8-15": 20,
+        "16-32": 6
+      },
+      "languages_per_message_position": {
+        "ja": 282,
+        "en": 268,
+        "zh-CN": 118,
+        "ko": 190,
+        "und": 10
+      },
+      "single_targets": {
+        "last": 30,
+        "earlier": 38
+      },
+      "max_history": 27
+    },
+    "test": {
+      "samples": 170,
+      "groups": 85,
+      "nonempty": 170,
+      "message_labels": {
+        "not_direct": 639,
+        "confirmed": 120,
+        "possible": 103
+      },
+      "main_cases": {
+        "insufficient_context": 17,
+        "single": 68,
+        "ambiguous": 34,
+        "mixed": 17,
+        "multiple": 17,
+        "no_direct_reply": 17
+      },
+      "registers": {
+        "casual": 85,
+        "terse": 51,
+        "full": 34
+      },
+      "scenarios": {
+        "房间联机": 20,
+        "竞技协作": 20,
+        "副本配合": 20,
+        "公会闲聊": 30,
+        "装备交易": 30,
+        "组队集合": 20,
+        "采集制作": 20,
+        "探索解谜": 10
+      },
+      "history_lengths": {
+        "4-7": 64,
+        "1-3": 84,
+        "16-32": 8,
+        "8-15": 14
+      },
+      "languages_per_message_position": {
+        "en": 248,
+        "zh-CN": 116,
+        "und": 6,
+        "ja": 310,
+        "ko": 182
+      },
+      "single_targets": {
+        "last": 30,
+        "earlier": 38
+      },
+      "max_history": 27
+    }
+  },
+  "pilot_subset": {
+    "samples": 200,
+    "groups": 100,
+    "nonempty": 198,
+    "message_labels": {
+      "possible": 120,
+      "confirmed": 140,
+      "not_direct": 732
+    },
+    "main_cases": {
+      "mixed": 20,
+      "single": 80,
+      "ambiguous": 40,
+      "multiple": 20,
+      "no_direct_reply": 20,
+      "insufficient_context": 20
+    },
+    "registers": {
+      "casual": 100,
+      "terse": 60,
+      "full": 40
+    },
+    "scenarios": {
+      "采集制作": 20,
+      "副本配合": 30,
+      "竞技协作": 20,
+      "装备交易": 30,
+      "公会闲聊": 30,
+      "组队集合": 30,
+      "探索解谜": 20,
+      "房间联机": 20
+    },
+    "history_lengths": {
+      "1-3": 106,
+      "4-7": 64,
+      "16-32": 8,
+      "8-15": 20,
+      "empty": 2
+    },
+    "languages_per_message_position": {
+      "ja": 368,
+      "en": 294,
+      "ko": 192,
+      "zh-CN": 132,
+      "und": 6
+    },
+    "single_targets": {
+      "last": 37,
+      "earlier": 43
+    },
+    "max_history": 32
+  },
+  "dedup": {
+    "normalized_unique_drafts": 1000,
+    "unique_histories": 500,
+    "max_history_bigram_dice": 0.4407,
+    "cross_group_reused_nonempty_messages": 0,
+    "cross_split_groups": 0
+  },
+  "cases_by_register": {
+    "full": {
+      "multiple": 56,
+      "no_direct_reply": 18,
+      "insufficient_context": 21,
+      "single": 57,
+      "ambiguous": 18,
+      "mixed": 30
+    },
+    "casual": {
+      "mixed": 54,
+      "single": 202,
+      "ambiguous": 91,
+      "no_direct_reply": 68,
+      "insufficient_context": 55,
+      "multiple": 30
+    },
+    "terse": {
+      "single": 141,
+      "ambiguous": 91,
+      "mixed": 16,
+      "multiple": 14,
+      "insufficient_context": 24,
+      "no_direct_reply": 14
+    }
+  },
+  "sample_flags": {
+    "older_target": 362,
+    "parallel_requests": 300,
+    "mixed": 100,
+    "colloquial": 500,
+    "multilingual": 972,
+    "short_reply": 300,
+    "cross_channel": 322,
+    "independent": 100,
+    "missing_reference": 100,
+    "long_context": 144,
+    "revised": 180,
+    "same_speaker": 216,
+    "multi_answer": 100,
+    "name_cue": 26,
+    "unknown_language": 34,
+    "digits": 45,
+    "one_message": 20,
+    "ocr_partial": 26,
+    "empty_context": 2,
+    "same_name": 4,
+    "unknown_target_language": 4
+  },
+  "mean_draft_characters": {
+    "casual": 9.4,
+    "terse": 3.78,
+    "full": 15.96
+  },
+  "confirmed_languages": {
+    "en": 217,
+    "ko": 160,
+    "ja": 296,
+    "zh-CN": 24,
+    "und": 4
+  },
+  "possible_languages": {
+    "ja": 234,
+    "ko": 127,
+    "en": 222,
+    "zh-CN": 20
+  },
+  "blind_comparisons": {
+    "first": {
+      "checked": 1000,
+      "agreed": 994,
+      "differences": [
+        {
+          "group": "l076",
+          "draft": 2,
+          "author": "2?1,3",
+          "blind": "2",
+          "pilot": true
+        },
+        {
+          "group": "p039",
+          "draft": 2,
+          "author": "8?6,7",
+          "blind": "8",
+          "pilot": false
+        },
+        {
+          "group": "p066",
+          "draft": 2,
+          "author": "4?1,2",
+          "blind": "4",
+          "pilot": false
+        },
+        {
+          "group": "p071",
+          "draft": 1,
+          "author": "?5,6",
+          "blind": "?5,6,7",
+          "pilot": false
+        },
+        {
+          "group": "s104",
+          "draft": 1,
+          "author": "?1,3",
+          "blind": "?1,2,3",
+          "pilot": false
+        },
+        {
+          "group": "s111",
+          "draft": 2,
+          "author": "1?2,3",
+          "blind": "1,2",
+          "pilot": false
+        }
+      ]
+    },
+    "recheck": {
+      "checked": 120,
+      "agreed": 119,
+      "differences": [
+        {
+          "group": "s061",
+          "draft": 2,
+          "author": "I",
+          "blind": "N",
+          "pilot": false
+        }
+      ]
+    },
+    "final": {
+      "checked": 10,
+      "agreed": 10,
+      "differences": []
+    }
+  },
+  "sha256": {
+    "train.jsonl": "f4c49276ccd7008dcacaa069c44311c191274d001f27fa281c8716681539fcc3",
+    "validation.jsonl": "f6e5759ab97e9f428226f36990f5aaa1de801205ddd3995f064dc94ec5063af6",
+    "test.jsonl": "2df6bfacc6d9d96fc39254a8c855200866721a99df9797f7fbc99120b6643d35"
+  }
+}

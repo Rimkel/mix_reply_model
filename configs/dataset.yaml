@@ -1,0 +1,5 @@
+dataset:
+  directory: datasets/batch-01
+  schema: 2.0-batch.1
+  pilot_only: false
+  cache_dir: cache/embeddings

@@ -1,0 +1,8 @@
+{
+  "context": [
+    {"message_id":"m1","text":"Is the new map open yet?","speaker_name":"Kim","channel":"guild","language":"en"},
+    {"message_id":"m2","text":"弓はいくら？","speaker_name":"Kai","channel":"trade","language":"ja"},
+    {"message_id":"m3","text":"지금 몇 명이에요?","speaker_name":"Nara","channel":"party","language":"ko"}
+  ],
+  "draft":{"text":"这把弓卖三百金币。","language":"zh-CN"}
+}
